@@ -1,0 +1,16 @@
+{
+  "name": "storm",
+  "displayName": "STORM Research & Roundtable",
+  "version": "0.2.2",
+  "description": "Multi-perspective deep research and moderated expert roundtables that write Wikipedia-style, fully-cited articles and reports. Native Antigravity port of Stanford OVAL STORM / Co-STORM with zero runtime dependencies.",
+  "author": {
+    "name": "coolTheWorld (upstream) / Antigravity port"
+  },
+  "homepage": "https://github.com/coolTheWorld/stanford-oval-storm-skills",
+  "repository": "https://github.com/coolTheWorld/stanford-oval-storm-skills",
+  "suggestedPrompts": [
+    "Use storm-research to write a cited deep-research article on AI-native GUI paradigms (--depth standard)",
+    "Use storm-discuss to start a moderated expert roundtable on local-first software architecture",
+    "Resume my latest storm-discuss session and generate the final cited report"
+  ]
+}
