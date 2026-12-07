@@ -1,0 +1,65 @@
+# References
+
+- [1] liem-opc-harness AGENTS.md — file:///Users/liemchen/CODE/liem-opc-harness/AGENTS.md — lanes: repo-core-pruning:S1, positioning-distribution:S19, multi-surface-protocols:S1
+- [2] DeepSeek Harness Architecture (docs/architecture.md) — file:///Users/liemchen/CODE/liem-opc-harness/docs/architecture.md — lanes: local-audit:L1
+- [3] Packages Workspace Map (packages/README.md) — file:///Users/liemchen/CODE/liem-opc-harness/packages/README.md — lanes: local-audit:L2
+- [4] Root package.json Workspaces and Gates — file:///Users/liemchen/CODE/liem-opc-harness/package.json — lanes: local-audit:L3
+- [5] dsh-base Bundle Patch (packages/bundle/base/cordis.patch.yml) — file:///Users/liemchen/CODE/liem-opc-harness/packages/bundle/base/cordis.patch.yml — lanes: local-audit:L4
+- [6] Remote API Layers (packages/api/README.md) — file:///Users/liemchen/CODE/liem-opc-harness/packages/api/README.md — lanes: local-audit:L5
+- [7] Plugin Market Index Generator (apps/plugin-market-generator/README.md) — file:///Users/liemchen/CODE/liem-opc-harness/apps/plugin-market-generator/README.md — lanes: local-audit:L6, repo-core-pruning:S7
+- [8] Experimental Packages Map (packages/experimental/README.md) — file:///Users/liemchen/CODE/liem-opc-harness/packages/experimental/README.md — lanes: local-audit:L7, repo-core-pruning:S12
+- [9] Vendored IM Adapters (vendor/im/README.md) — file:///Users/liemchen/CODE/liem-opc-harness/vendor/im/README.md — lanes: local-audit:L8
+- [10] Connector Plugins Catalog (packages/connector/) — file:///Users/liemchen/CODE/liem-opc-harness/packages/connector — lanes: local-audit:L9, repo-core-pruning:S19
+- [11] Mastra Documentation - Getting Started and create-mastra CLI — https://mastra.ai/docs/getting-started/installation — lanes: positioning-distribution:S1
+- [12] Mastra Documentation - CLI Non-Interactive Flags — https://mastra.ai/docs/getting-started/project-structure — lanes: positioning-distribution:S2
+- [13] Mastra Documentation - Embedded Package Docs and SKILL.md — https://mastra.ai/docs/getting-started/mcp-docs-server — lanes: positioning-distribution:S3
+- [14] Mastra Documentation - @mastra/mcp-docs-server — https://www.npmjs.com/package/@mastra/mcp-docs-server — lanes: positioning-distribution:S4
+- [15] Mastra Documentation - Built-in MCP Server Endpoint — https://mastra.ai/docs/tools-mcp/mcp-overview — lanes: positioning-distribution:S5
+- [16] LangChain Documentation - LangGraph Overview — https://docs.langchain.com/oss/python/langgraph/overview — lanes: positioning-distribution:S6
+- [17] LangChain Documentation - LangGraph CLI and Deployment — https://docs.langchain.com/langsmith/cli — lanes: positioning-distribution:S7
+- [18] LangChain Documentation - LangGraph CLI Commands — https://docs.langchain.com/langsmith/application-structure — lanes: positioning-distribution:S8
+- [19] LangChain Documentation - LangGraph Templates Code Ownership — https://docs.langchain.com/langsmith/templates — lanes: positioning-distribution:S9
+- [20] Vercel Documentation - AI SDK Overview and Ecosystem — https://ai-sdk.dev/docs/introduction — lanes: positioning-distribution:S10
+- [21] Vercel AI SDK Documentation - Templates and Starters — https://vercel.com/templates/ai — lanes: positioning-distribution:S11
+- [22] Vercel AI SDK Documentation - AI Gateway and Deployment — https://vercel.com/docs/ai-gateway — lanes: positioning-distribution:S12
+- [23] OpenAI Agents SDK Official Docs - Design Philosophy — https://openai.github.io/openai-agents-python/ — lanes: positioning-distribution:S13
+- [24] OpenAI Agents SDK GitHub Repository — https://github.com/openai/openai-agents-python — lanes: positioning-distribution:S14
+- [25] OpenAI Official Documentation - Agents SDK Multi-Language Support — https://openai.github.io/openai-agents-js/ — lanes: positioning-distribution:S15
+- [26] Koishi Official Documentation - Ecosystem and Plugin Market — https://koishi.chat/en/ — lanes: positioning-distribution:S16
+- [27] Koishi Official Documentation - Boilerplate, koishi.yml and Local Plugin Setup — https://koishi.chat/en/manual/starter/boilerplate.html — lanes: positioning-distribution:S17
+- [28] Koishi Boilerplate GitHub Repository — https://github.com/koishijs/boilerplate — lanes: positioning-distribution:S18
+- [29] shadcn/ui Official Documentation - Monorepo and Code Distribution — https://ui.shadcn.com/docs/monorepo — lanes: positioning-distribution:S20
+- [30] OpenStatus Engineering - Monorepo Shared Workspace Trade-offs — https://www.openstatus.dev/blog — lanes: positioning-distribution:S21
+- [31] Red Hat - AGENTS.md Standard for Coding Agents — https://developers.redhat.com — lanes: positioning-distribution:S22
+- [32] Agent Skills Open Standard Specification (agentskills.io) — https://agentskills.io/specification — lanes: positioning-distribution:S23, multi-surface-protocols:S10
+- [33] Model Context Protocol Specification - Transports — https://modelcontextprotocol.io/specification — lanes: multi-surface-protocols:S2
+- [34] Model Context Protocol Streamable HTTP Specification — https://modelcontextprotocol.io/specification/2025-03-26/basic/transports — lanes: multi-surface-protocols:S3
+- [35] Model Context Protocol stdio Transport Rules — https://modelcontextprotocol.io/docs/concepts/transports — lanes: multi-surface-protocols:S4
+- [36] Linux Foundation - Agent2Agent (A2A) Protocol Announcement — https://www.linuxfoundation.org — lanes: multi-surface-protocols:S5
+- [37] Agentic AI Foundation (AAIF) - A2A and Open Agent Standards — https://aaif.io — lanes: multi-surface-protocols:S6
+- [38] A2A Protocol Specification - Architecture and Layering — https://a2a-protocol.org — lanes: multi-surface-protocols:S7
+- [39] A2A Protocol Specification - Security, Agent Card and Task Lifecycle — https://a2a-protocol.org/latest/specification/ — lanes: multi-surface-protocols:S8
+- [40] Agent Client Protocol (ACP) Specification — https://agentclientprotocol.com — lanes: multi-surface-protocols:S9
+- [41] Claude Code Plugins and Marketplace Documentation — https://code.claude.com — lanes: multi-surface-protocols:S11
+- [42] OpenAI Codex CLI, Skills, MCP and Plugins Documentation — https://developers.openai.com — lanes: multi-surface-protocols:S12
+- [43] 微信小程序官方文档 - wx.request enableChunked 与 RequestTask.onChunkReceived — https://developers.weixin.qq.com/miniprogram/dev/api/network/request/RequestTask.onChunkReceived.html — lanes: multi-surface-protocols:S13
+- [44] 微信小程序官方文档 - RequestTask.offChunkReceived — https://developers.weixin.qq.com/miniprogram/dev/api/network/request/RequestTask.offChunkReceived.html — lanes: multi-surface-protocols:S14
+- [45] Cursor Plugins, Rules and Marketplace Documentation — https://cursor.com — lanes: multi-surface-protocols:S15
+- [46] 飞书开放平台官方文档 - 使用长连接接收事件与回调 — https://open.feishu.cn/document/server-docs/event-subscription-guide/receive-event-via-websocket — lanes: multi-surface-protocols:S16
+- [47] 钉钉开放平台官方文档 - Stream 模式协议接入说明 — https://open.dingtalk.com/document/org/stream-mode-protocol-access-description — lanes: multi-surface-protocols:S17
+- [48] DSH Plugin Market Index Validator (packages/util/plugin-market-index) — file:///Users/liemchen/CODE/liem-opc-harness/packages/util/plugin-market-index/README.md — lanes: repo-core-pruning:S8
+- [49] DSH Plugin Manager (packages/boot/plugin-manager) — file:///Users/liemchen/CODE/liem-opc-harness/packages/boot/plugin-manager/README.md — lanes: repo-core-pruning:S9
+- [50] DSH Account Package (packages/account) — file:///Users/liemchen/CODE/liem-opc-harness/packages/account — lanes: repo-core-pruning:S11
+- [51] DSH Desktop Publisher (apps/desktop-publisher) — file:///Users/liemchen/CODE/liem-opc-harness/apps/desktop-publisher — lanes: repo-core-pruning:S13
+- [52] DSH Telemetry Package (packages/telemetry) — file:///Users/liemchen/CODE/liem-opc-harness/packages/telemetry — lanes: repo-core-pruning:S14
+- [53] DSH Native System Addon (native/README.md) — file:///Users/liemchen/CODE/liem-opc-harness/native/README.md — lanes: repo-core-pruning:S15
+- [54] PyPI deepseek-harness-sdk — https://pypi.org/project/deepseek-harness-sdk/ — lanes: repo-core-pruning:S20
+- [55] Anthropic Engineering - Effective harnesses for long-running agents — https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
+- [56] LangChain Documentation - Deep Agents and Agent Harness Taxonomy — https://docs.langchain.com
+- [57] Git SCM Official Documentation - git-rerere — https://git-scm.com/docs/git-rerere
+- [58] AGENTS.md Official Specification — https://agents.md/
+- [59] 企业微信开发者中心 - 接收消息与事件回调及加解密方案 — https://developer.work.weixin.qq.com/
+- [60] Google Antigravity - Plugins, Skills and MCP — https://antigravity.google
+- [61] pnpm-workspace.yaml and packages/*/* inventory — file:///Users/liemchen/CODE/liem-opc-harness/pnpm-workspace.yaml
+- [62] dsh-base Package Dependencies — file:///Users/liemchen/CODE/liem-opc-harness/packages/bundle/base/package.json
+- [63] Product Package Policy (optional package registry) — file:///Users/liemchen/CODE/liem-opc-harness/scripts/product-package-policy.ts

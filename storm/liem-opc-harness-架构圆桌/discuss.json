@@ -1,0 +1,30 @@
+{
+  "topic": "基于 DeepSeek Harness Fork 改造可拓展多端 Agent 应用开发框架（定位、分发、裁剪与多形态集成）",
+  "roster": [
+    {
+      "name": "产品与生态战略顾问",
+      "persona": "资深 AI 开发者生态与产品战略专家，擅长精准定义框架市场定位、目标用户分层与插件生态飞轮。",
+      "probes": "核心目标群体取舍、与 Mastra/LangGraph/Vercel AI SDK 的差异化护城河、插件市场冷启动与商业边界。"
+    },
+    {
+      "name": "Harness 核心与裁剪架构师",
+      "persona": "深度熟悉 Cordis 微内核与 DeepSeek Harness 源码的底层架构师，擅长识别核心接缝、解耦强绑定模块与控制 Fork 维护成本。",
+      "probes": "哪些包是不可动摇的底座、DeepSeek 强绑定剥离清单、experimental 精选转正、门禁与双 SDK 瘦身策略。"
+    },
+    {
+      "name": "框架分发与工程体验架构师",
+      "persona": "开发者体验（DX）与 Monorepo 工程化专家，专攻全栈框架分发范式、上游同步机制与 Coding Agent 一等公民初始化体验。",
+      "probes": "Fork vs Template vs CLI+NPM Bundle 分层所有权、上游 DSH 升级通道、非交互 CLI 与 AGENTS.md/SKILL.md 快速初始化。"
+    },
+    {
+      "name": "多端集成与协议架构师",
+      "persona": "跨端通信与开放 Agent 协议（MCP/A2A/ACP）架构师，专注一套单体底座无缝支撑 Web/小程序/Desktop/IDE 插件/IM 数字同事。",
+      "probes": "单体云应用多租户与小程序分块流、编码 Agent 统一资产打包、IM 长连接与 Webhook 双模、MCP Server 与 A2A 端点暴露。"
+    }
+  ],
+  "beat": 3,
+  "consecutiveExpertTurns": 2,
+  "utteranceCount": 9,
+  "warmStart": "mini-research",
+  "lang": "zh-CN"
+}
