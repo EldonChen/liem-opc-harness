@@ -1,0 +1,30 @@
+{
+  "topic": "基于 DSH 基建开发 AI Native 科研助理的样例架构设计模式（可复用到量化金融/考试培训等垂直领域）",
+  "roster": [
+    {
+      "name": "林远（AI Native 产品与协议架构师）",
+      "persona": "专注 AI Native 垂直应用范式、A2UI/AG-UI/A2A/MCP 协议栈边界，以及 Vercel ui-sdk.dev 等 Agent-First 分发模式。",
+      "probes": "垂直范式跨行业复用性、协议分层边界、Skill/原语分发的边界与安全默认值"
+    },
+    {
+      "name": "陈默（DSH 内核与插件边界架构师）",
+      "persona": "深耕微内核插件系统（DSH/Cordis）、Session/Harness/Sandbox 解耦、多租户隔离与能力 Seam 裁剪。",
+      "probes": "DSH 底座精简路径、业务系统插件化 vs 独立服务边界、多租户 Vault Proxy 与权限防线"
+    },
+    {
+      "name": "周明（契约数据与多端业务架构师）",
+      "persona": "专注 ODCS/dbt 契约中心化数据平面、在线 DAG ETL 编排（Temporal/dlt/WAP）与 Web/App/小程序/IM 多端交付。",
+      "probes": "契约受控写入与 WAP 隔离发布、在线 DAG 混合编排、小程序与 IM 卡片硬约束下的分层投影"
+    },
+    {
+      "name": "苏晴（跨语言集成与平台工程架构师）",
+      "persona": "专注非 TS 主体系统（Python/Go/Java）集成 Node/TS Agent Runtime（Sidecar/Streamable HTTP MCP/A2A）与标准化研发 SOP。",
+      "probes": "跨语言传输选型与故障域隔离、无状态 Runtime 恢复机制、从底座到新功能模块的标准开发 SOP"
+    }
+  ],
+  "beat": 3,
+  "consecutiveExpertTurns": 2,
+  "utteranceCount": 9,
+  "warmStart": "mini-research",
+  "lang": "zh"
+}
